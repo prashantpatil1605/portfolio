@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prashant Patil | Backend & AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Prashant Murlidhar Patil - Final-year B.Tech Computer Engineering student specializing in Python Backend, REST APIs, and Applied AI/ML." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar (Follow-through indicator) -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">prashant<span>.dev</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <!-- Apne Google Drive / PDF resume ka link yahan daalein -->
+      <a href="https://drive.google.com/file/d/1SgiFM1v5NxX9E58e2aqQKCb4DkZEDVeO/view?usp=drivesdk" target="_blank" rel="noopener" class="btn btn-primary btn-motion btn-windup">
+        Resume <span>↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    
+    <section id="home" class="hero container">
+      <div class="hero-layout">
+        <!-- Left Side: Aapka existing text -->
+        <div class="hero-content">
+          <div class="status-pill pose-reveal stagger-1">
+            <span class="pulse-dot"></span>
+            Open for SDE / Backend / AI-ML Internships (2027 Batch)
+          </div>
+
+          <h1 class="hero-name pose-reveal stagger-2">
+            Hi, I'm <span class="gradient-text">Prashant Patil</span>
+          </h1>
+
+          <h2 class="hero-title pose-reveal stagger-2">
+            Building scalable <span class="gradient-text">Python Backends</span> & grounded <span class="gradient-text">AI Systems</span>.
+          </h2>
+
+          <p class="hero-subtitle pose-reveal stagger-3">
+            I am <strong>Prashant Murlidhar Patil</strong>, a final-year B.Tech Computer Engineering student (2027) applying for SDE and AI/ML Intern roles. Core stack: Python, Java (DSA), FastAPI, SQL, and Supabase (pgvector). I build hybrid RAG and LLM-based applications that return source-cited, grounded answers.
+          </p>
+
+          <div class="hero-actions pose-reveal stagger-4">
+            <a href="#projects" class="btn btn-primary btn-motion btn-windup">
+              View Projects <span class="arrow-launch">→</span>
+            </a>
+            <a href="https://github.com/prashantpatil1605" target="_blank" rel="noopener" class="btn btn-secondary btn-motion">
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/prashant05-patil" target="_blank" rel="noopener" class="btn btn-secondary btn-motion">
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side: Terminal Window (Red, Yellow, Green Dots) -->
+        <div class="terminal-card pose-reveal stagger-3">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="terminal-title">prashant@dev-station: ~</span>
+          </div>
+
+          <div class="terminal-body">
+            <div class="term-line">
+              <span class="term-prompt">prashant@dev:~$</span> <span class="term-cmd">whoami</span>
+            </div>
+            <div class="term-output">Prashant Patil — Backend & AI/ML Engineer</div>
+
+            <div class="term-line">
+              <span class="term-prompt">prashant@dev:~$</span> <span class="term-cmd">cat skills.txt</span>
+            </div>
+            <div class="term-output">Python, Java (DSA), FastAPI, SQL, Supabase (pgvector), Hybrid RAG</div>
+
+            <div class="term-line">
+              <span class="term-prompt">prashant@dev:~$</span> <span class="term-cmd">python aegisai.py --verify</span>
+            </div>
+            <div class="term-output">Hybrid RAG online... BM25 + pgvector RRF, grounded answers ready.</div>
+
+            <div class="term-line">
+              <span class="term-prompt">prashant@dev:~$</span> <span class="term-cmd">status --career</span>
+            </div>
+            <div class="term-output">Open for SDE / Backend / AI-ML Internships (2027 Batch).<span class="term-cursor"></span></div>
+          </div>
+        </div>
+      </div>
+
+        <!-- Quick Recruiter Stats -->
+        <div class="stats-grid pose-reveal stagger-4">
+          <div class="stat-box">
+            <span class="stat-num">2+</span>
+            <span class="stat-label">End-to-End Projects</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">70+</span>
+            <span class="stat-label">LeetCode Problems</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">7.0</span>
+            <span class="stat-label">CGPA (Till Sem VI)</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Projects Section (Staging the Focus + Follow-through) -->
+    <section id="projects" class="section container">
+      <div class="section-header pose-reveal">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <!-- Filter Buttons (Squash & Stretch) -->
+        <div class="filter-group" role="tablist">
+          <button class="filter-btn active btn-motion" data-filter="all">All</button>
+          <button class="filter-btn btn-motion" data-filter="ai">AI & Backend</button>
+          <!-- <button class="filter-btn btn-motion" data-filter="mobile">Android & Web</button> -->
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: AegisAI -->
+        <article class="project-card pose-reveal stagger-1" data-category="ai">
+          <div class="card-spotlight"></div>
+          <div class="card-inner">
+            <div class="card-top child-follow f-1">
+              <span class="project-tag">Hybrid RAG • FastAPI</span>
+              <div class="card-links">
+                <a href="https://github.com/prashantpatil1605/aegisai-hybrid-rag" target="_blank" rel="noopener" class="icon-link btn-windup">GitHub ↗</a>
+                <!-- Live link add karne ke liye # replace karein -->
+                <a href="https://aegisai-hybrid-rag.onrender.com" target="_blank" rel="noopener" class="icon-link btn-windup">Live ↗</a>
+              </div>
+            </div>
+
+            <h3 class="project-title child-follow f-2">AegisAI — Grounded Document QA</h3>
+            <p class="project-desc child-follow f-3">
+              9-module Hybrid RAG system jo Supabase (pgvector) aur BM25 ko Reciprocal Rank Fusion (RRF) ke saath combine karta hai. 3-stage verification layer (conflict guard, claim grounding, audit memory) aur 4 REST API workflows ke saath built.
+            </p>
+
+            <ul class="tech-pills child-follow f-4">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Supabase pgvector</li>
+              <li>BM25 + RRF</li>
+              <li>REST API</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 2: ResuMetric -->
+        <article class="project-card pose-reveal stagger-2" data-category="ai">
+          <div class="card-spotlight"></div>
+          <div class="card-inner">
+            <div class="card-top child-follow f-1">
+              <span class="project-tag">Applied NLP • GenAI</span>
+              <div class="card-links">
+                <a href="https://github.com/prashantpatil1605/resumetric-resume-analyzer" target="_blank" rel="noopener" class="icon-link btn-windup">GitHub ↗</a>
+                <a href="https://resumetric-resume-analyzer.onrender.com" target="_blank" rel="noopener" class="icon-link btn-windup">Live ↗</a>
+              </div>
+            </div>
+
+            <h3 class="project-title child-follow f-2">ResuMetric — AI Resume & JD Analyzer</h3>
+            <p class="project-desc child-follow f-3">
+              Interactive alignment engine jo boundary-aware skill-alias matching (75% weight) aur TF-IDF cosine similarity (25% weight) use karke resume-to-JD match score aur actionable feedback generate karta hai.
+            </p>
+
+            <ul class="tech-pills child-follow f-4">
+              <li>Python</li>
+              <li>Gradio</li>
+              <li>scikit-learn</li>
+              <li>Groq API</li>
+              <li>PyPDF2</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 3: Tourist Safety App -->
+        <!-- <article class="project-card pose-reveal stagger-3" data-category="mobile">
+          <div class="card-spotlight"></div>
+          <div class="card-inner">
+            <div class="card-top child-follow f-1">
+              <span class="project-tag">Android • Real-time Safety</span>
+              <div class="card-links">
+                <a href="https://github.com/prashantpatil1605" target="_blank" rel="noopener" class="icon-link btn-windup">GitHub ↗</a>
+                <a href="#" target="_blank" rel="noopener" class="icon-link btn-windup">Demo ↗</a>
+              </div>
+            </div>
+
+            <h3 class="project-title child-follow f-2">Tourist Safety App & Admin Dashboard</h3>
+            <p class="project-desc child-follow f-3">
+              Live GPS tracking, predefined danger-zone alerts, aur SOS notifications wala Android app. Custom Tourist Risk Assessment Algorithm (TRAA) aur React-based admin dashboard ke saath integrate kiya gaya.
+            </p>
+
+            <ul class="tech-pills child-follow f-4">
+              <li>Kotlin</li>
+              <li>Jetpack Compose</li>
+              <li>Google Maps SDK</li>
+              <li>Firebase</li>
+              <li>React</li>
+            </ul>
+          </div>
+        </article> -->
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container">
+      <div class="section-header pose-reveal">
+        <div>
+          <p class="eyebrow">Tech Stack</p>
+          <h2 class="section-title">Skills & Tools</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card pose-reveal stagger-1">
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>Java</span><span>JavaScript</span><span>SQL</span><span>Kotlin</span><span>C</span>
+          </div>
+        </div>
+
+        <div class="skill-card pose-reveal stagger-2">
+          <h3>Backend & Frameworks</h3>
+          <div class="skill-tags">
+            <span>FastAPI</span><span>Django</span><span>REST APIs</span><span>React</span><span>Streamlit</span><span>Gradio</span>
+          </div>
+        </div>
+
+        <div class="skill-card pose-reveal stagger-3">
+          <h3>AI / ML & Data</h3>
+          <div class="skill-tags">
+            <span>Hybrid RAG</span><span>scikit-learn</span><span>Pandas</span><span>NumPy</span><span>NLTK</span><span>pgvector</span>
+            <span>LLM</span>
+          </div>
+        </div>
+
+        <div class="skill-card pose-reveal stagger-4">
+          <h3>Databases & Tools</h3>
+          <div class="skill-tags">
+            <span>PostgreSQL</span><span>MySQL</span><span>Supabase</span><span>MySQL</span><span>Firebase</span><span>Git & GitHub</span><span>Redis (Basics)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section container">
+      <div class="section-header pose-reveal">
+        <div>
+          <p class="eyebrow">Background</p>
+          <h2 class="section-title">Education & Certifications</h2>
+        </div>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="info-card pose-reveal stagger-1">
+          <span class="date-badge">2023 – 2027</span>
+          <h3>B.Tech in Computer Engineering</h3>
+          <p class="muted">S.S.V.P.S.'s Bapusaheb Shivajirao Deore College of Engineering, Dhule</p>
+          <p class="highlight-text">CGPA: 7.0 / 10 (Till Semester VI)</p>
+        </div>
+
+        <div class="info-card pose-reveal stagger-2">
+          <span class="date-badge">Certifications</span>
+          <h3>Cloud & Generative AI</h3>
+          <ul class="cert-list">
+            <li>AWS Academy Cloud Foundations  — AWS Academy</li>
+            <li>AWS Generative AI Foundations Certification  — AWS Academy</li>
+            <li>Python for Machine Learning Training — IIT Bombay</li>
+            <li>Python — Nation Skill Up, GeeksforGeeks</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-box pose-reveal">
+        <p class="eyebrow">Let's Connect</p>
+        <h2 class="section-title">Hiring for SDE, Backend, or AI/ML Intern Roles?</h2>
+        <p class="contact-desc">
+          I am actively applying for 2027 batch internships and full-time roles. Copy my email in one click or connect with me directly.
+        </p>
+
+        <div class="contact-actions">
+          <!-- Apna real email data-email me daalein -->
+          <button id="copyEmailBtn" class="btn btn-primary btn-motion btn-windup" data-email="prashantmpatil1606@gmail.com">
+            Copy Email
+          </button>
+          <a href="https://www.linkedin.com/in/prashant05-patil" target="_blank" rel="noopener" class="btn btn-secondary btn-motion">
+            LinkedIn Profile
+          </a>
+          <a href="https://github.com/prashantpatil1605" target="_blank" rel="noopener" class="btn btn-secondary btn-motion">
+            GitHub Profile
+          </a>
+        </div>
+        <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+      </div>
+      <!-- Feedback / Message Form -->
+        <form id="feedbackForm" class="feedback-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+          </div>
+          <textarea name="message" rows="4" placeholder="Share feedback, a suggestion, or an opportunity..." required></textarea>
+          <button type="submit" class="btn btn-primary btn-motion btn-windup">
+            Send Feedback <span class="arrow-launch">→</span>
+          </button>
+          <p id="formStatus" class="copy-status" aria-live="polite"></p>
+        </form>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© 2026 Prashant Murlidhar Patil • Built with clean HTML, CSS & Motion Design</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
