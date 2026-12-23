@@ -1,8 +1,8 @@
 # Prashant Murlidhar Patil — Backend & AI Engineer | B.Tech CSE ’27
 
-**GitHub:** [github.com/prashantpatil1605](https://github.com/prashantpatil1605) 
-**LinkedIn:** [linkedin.com/in/prashant05-patil](https://www.linkedin.com/in/prashant05-patil) 
-**Email:** [prashantmpatil1606@gmail.com](mailto:prashantmpatil1606@gmail.com)
+- **GitHub:** [github.com/prashantpatil1605](https://github.com/prashantpatil1605) 
+- **LinkedIn:** [linkedin.com/in/prashant05-patil](https://www.linkedin.com/in/prashant05-patil) 
+- **Email:** [prashantmpatil1606@gmail.com](mailto:prashantmpatil1606@gmail.com)
 
 Dark-mode personal developer portfolio built with vanilla **HTML5**, **CSS3**, and **JavaScript** (`index.html`, `style.css`, `script.js`), featuring subtle motion principles (squash and stretch, anticipation/wind-up, staging the focus, pose-to-pose, and follow-through), a square red-yellow-green dotted terminal name badge, project showcases (**AegisAI** and **ResuMetric**), recruiter metrics, certifications, and a Formspree feedback form.
 
